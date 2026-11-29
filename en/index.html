@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Guide to Industrial Robot Commissioning and Teaching — FANUC &amp; Kawasaki (Kroong)</title>
+<meta name="description" content="A 246-page field guide to FANUC R-30iB and Kawasaki E-series commissioning and teaching: 167 pendant screens, 14 diagrams, 15 field photographs and the 16-sheet setup sequence, in the order it happens on the line. Try the free sample — tool frame 3-point vs 6-point, Kawasaki E/D codes and a three-question quiz.">
+<meta name="keywords" content="FANUC, Kawasaki, robot commissioning, robot teaching, tool frame, SRVO-023, E1028, K-Logic, PMC, servo gun, positioner, spot welding">
+<meta name="author" content="Kroong">
+<link rel="canonical" href="https://kh010419-creator.github.io/robot-commissioning-ebook/en/">
+<link rel="alternate" hreflang="ko" href="https://kh010419-creator.github.io/robot-commissioning-ebook/">
+<link rel="alternate" hreflang="en" href="https://kh010419-creator.github.io/robot-commissioning-ebook/en/">
+<link rel="alternate" hreflang="x-default" href="https://kh010419-creator.github.io/robot-commissioning-ebook/en/">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Kroong — Field Guide">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Field Guide to Industrial Robot Commissioning and Teaching (246 pages)">
+<meta property="og:description" content="From the first day on the equipment to year three, and the year it takes to finish one project. FANUC and Kawasaki side by side, in the order you press the keys.">
+<meta property="og:url" content="https://kh010419-creator.github.io/robot-commissioning-ebook/en/">
+<meta property="og:image" content="https://kh010419-creator.github.io/robot-commissioning-ebook/assets/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Field Guide to Industrial Robot Commissioning and Teaching",
+  "alternateName": "자동화로봇 시운전·티칭 현장 생존 가이드",
+  "inLanguage": "en",
+  "author": { "@type": "Person", "name": "Kroong" },
+  "bookFormat": "https://schema.org/EBook",
+  "numberOfPages": 246,
+  "datePublished": "2026",
+  "about": ["FANUC R-30iB", "Kawasaki E series", "robot commissioning", "robot teaching", "spot welding", "sealing"],
+  "description": "Installation, commissioning, quality verification and mass production for FANUC and Kawasaki robots, documented in the order the screens are actually operated on the line."
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="mark" aria-hidden="true">K</span>
+      <span>Field Guide to Industrial Robot Commissioning</span>
+    </a>
+    <div class="lang">
+      <label for="lang-select">Language</label>
+      <select id="lang-select" data-lang-select aria-label="Select language">
+        <option value="../">한국어</option>
+        <option value="./" selected>English</option>
+        <option value="#editions">日本語 (PDF)</option>
+        <option value="#editions">Español (PDF)</option>
+        <option value="#editions">Português (PDF)</option>
+        <option value="#editions">Deutsch (PDF)</option>
+        <option value="#editions">Italiano (PDF)</option>
+        <option value="#editions">Français (PDF)</option>
+        <option value="#editions">हिन्दी (PDF)</option>
+        <option value="#editions">中文 · 简体 (PDF)</option>
+        <option value="#editions">中文 · 繁體 (PDF)</option>
+      </select>
+    </div>
+    <a class="header-cta" href="#buy">Buy the book</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ hero ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Three years on the line · v1.1 · 2026</p>
+        <h1 id="hero-title">Field Guide to Industrial Robot Commissioning and Teaching</h1>
+        <p class="lead">
+          From the first day on the equipment to year three, and the year it takes to finish one project.
+          Written by someone who learned it with manuals that were all text, in the order the keys are actually pressed.
+          FANUC R-30iB and Kawasaki E series, side by side, screen for screen.
+        </p>
+        <ul class="chips">
+          <li>246-page PDF</li>
+          <li>167 pendant screens</li>
+          <li>14 diagrams · 15 field photographs</li>
+          <li>16 setup sheets</li>
+          <li>13 basic questions</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#sample">Try the free sample</a>
+          <a class="btn btn-ghost" href="#buy" data-buy="gumroadUrl" data-lang="en" data-keep-label="yes">Get it on Gumroad · $19</a>
+        </div>
+        <p class="hero-note">Purchase links open soon. The free sample below works today.</p>
+      </div>
+      <div class="hero-figure">
+        <img src="../assets/img/cover-en.jpg" width="760" height="1086"
+             alt="Book cover: Field Guide to Industrial Robot Commissioning and Teaching, FANUC &amp; Kawasaki, by Kroong, 246 pages" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ who it's for ============ -->
+  <section class="soft" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">For whom</p>
+        <h2 id="who-title">Where people actually get stuck</h2>
+        <p>The book is not about moving a robot once. It covers the whole one-year cycle, from installation to mass production.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="num" aria-hidden="true">0–1</span>
+          <h3>Year 0–1, first robot</h3>
+          <p>The manual is all text and you do not know where to put your hand first. Chapters 1–7 pick out only what the first week throws at you, as a sequence.</p>
+        </div>
+        <div class="card">
+          <span class="num" aria-hidden="true">1–2</span>
+          <h3>Year 1–2, pendant in hand</h3>
+          <p>“The PLC gave START, why won’t it run.” The five remote locks, the internal PLC and the stop-signal screen, one screen at a time.</p>
+        </div>
+        <div class="card">
+          <span class="num" aria-hidden="true">2–3</span>
+          <h3>Year 2–3, running the setup</h3>
+          <p>You have followed someone else’s spreadsheet and got it wrong once. Chapter 6 follows the 16 setup sheets without skipping one.</p>
+        </div>
+        <div class="card">
+          <span class="num" aria-hidden="true">Lead</span>
+          <h3>The senior who has to teach</h3>
+          <p>No material to hand down. Five training-room missions and 21 quiz questions actually set for junior engineers, with model answers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ what's different ============ -->
+  <section aria-labelledby="diff-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">What is different</p>
+        <h2 id="diff-title">Three things the manuals do not do</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>In the order you press</h3>
+          <p>Chapter 6 runs the 16-sheet setup spreadsheet as it was used on the line. <code>R 1011</code> → <code>R 1030</code> → payload measurement → <code>lsqexe</code>: what to press next stays connected.</p>
+        </div>
+        <div class="card">
+          <h3>Two makers side by side</h3>
+          <p>The screens, commands and error codes that do the same job, placed next to each other. <code>SRVO-050</code> and <code>E1028</code>, <code>FINE</code> and accuracy 1, mapped in one table.</p>
+        </div>
+        <div class="card">
+          <h3>Pictures before prose</h3>
+          <p>Learning from text-only manuals was the hardest part. 167 pendant screens, 14 diagrams and 15 field photographs sit beside the text, with captions that say what to look at.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ contents ============ -->
+  <section class="soft" aria-labelledby="toc-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Contents</p>
+        <h2 id="toc-title">Contents · 246 pages</h2>
+        <p>Page numbers are the PDF pages. Controller keys, menus, parameters and error codes are left exactly as they appear on the pendant.</p>
+      </div>
+      <div class="toc">
+        <div>
+          <h3>Part 1 — Building the line (year 0–1)</h3>
+          <ol>
+            <li><span class="t">Prologue. The first day I went to the plant with my hopes up</span><span class="p">4</span></li>
+            <li><span class="t">Chapter 1. One cycle is one year — from installation to mass production</span><span class="p">5</span></li>
+            <li><span class="t">Chapter 2. A field dictionary — the people who call the same object by different names</span><span class="p">9</span></li>
+            <li><span class="t">Chapter 3. First steps on the robot pendant — and Kawasaki versus FANUC</span><span class="p">23</span></li>
+            <li><span class="t">Chapter 4. The signal system — from the robot’s internal PLC to beyond the process PLC</span><span class="p">63</span></li>
+            <li><span class="t">Chapter 5. Reading one line of a program — motion, speed, accuracy, wait, output</span><span class="p">80</span></li>
+            <li><span class="t">Chapter 6. The real setup sequence — following the 16-sheet spreadsheet as it is</span><span class="p">88</span></li>
+            <li><span class="t">Chapter 7. Quality verification and mass production — from teaching to a hundred units</span><span class="p">184</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3>Part 2 — Logic, arithmetic, communication (year 2–3)</h3>
+          <ol>
+            <li><span class="t">Chapter 8. Mastering the robot’s internal PLC — K-Logic · FANUC integrated PMC · BG Logic</span><span class="p">190</span></li>
+          </ol>
+          <h3 style="margin-top:20px">Appendices</h3>
+          <ol>
+            <li class="appendix"><span class="t">A. A concept map for servo-gun and positioner setup</span><span class="p">210</span></li>
+            <li class="appendix"><span class="t">B. Glossary index at a glance</span><span class="p">216</span></li>
+            <li class="appendix"><span class="t">C. Open questions before the next chapter</span><span class="p">221</span></li>
+            <li class="appendix"><span class="t">D. Basic check quiz (13) · training-room missions (5) · pop quiz (8)</span><span class="p">223</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ previews ============ -->
+  <section aria-labelledby="preview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Inside the book</p>
+        <h2 id="preview-title">A few pages</h2>
+        <p>One diagram and two pendant screens photographed on the line. Customer and unit details are masked.</p>
+      </div>
+      <div class="figs">
+        <figure class="fig">
+          <img src="../assets/img/preview-toolframe-en.jpg" loading="lazy" width="1400" height="924"
+               alt="Diagram: FANUC three-point and six-point tool frame — three-point fixes position, six-point adds orientation">
+          <figcaption>
+            <b>3-16 The FANUC tool frame</b>
+            Three-point touches one point in three postures and fixes X·Y·Z only; six-point adds three direction points and fixes W·P·R too.
+          </figcaption>
+        </figure>
+        <figure class="fig">
+          <img src="../assets/img/preview-stop-signal.jpg" loading="lazy" width="1100" height="1467"
+               alt="Field photograph: the STATUS Stop Signal screen on a FANUC pendant">
+          <figcaption>
+            <b>3-13 The stop signal screen</b>
+            The screen to open before the alarm when “the robot will not move”. Which of the twelve lines reads TRUE.
+          </figcaption>
+        </figure>
+        <figure class="fig">
+          <img src="../assets/img/preview-kw-e1288.jpg" loading="lazy" width="1100" height="1462"
+               alt="Field photograph: a Kawasaki pendant showing E1288">
+          <figcaption>
+            <b>3-18 A Kawasaki E code</b>
+            <code>E1288</code> is a minor failure: remove the cause, then an error reset clears it. A <code>D</code> code does not clear that way.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ free sample ============ -->
+  <section class="soft" id="sample" aria-labelledby="sample-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Free sample</p>
+        <h2 id="sample-title">Free sample — read first, decide after</h2>
+        <p>Here is the summary of 3-16 and 3-18, and three questions from the Appendix D basic check quiz, exactly as they appear in the book. Pick an answer and the explanation and the section it comes from appear.</p>
+      </div>
+
+      <div class="sample-box">
+        <h3>3-16 · The tool frame — three-point and six-point, and the check that tells you it is wrong</h3>
+        <p class="sub">Six values go into a tool frame: <code>X</code>·<code>Y</code>·<code>Z</code> is where the tip (the TCP) sits, and <code>W</code>·<code>P</code>·<code>R</code> is how far the tool is rotated. Set it wrong and the error is stored with every point taught with that tool.</p>
+
+        <div class="two-alarm">
+          <div class="alarm">
+            <p class="code">Three Point</p>
+            <p class="mean">Position only — X·Y·Z</p>
+            <ul>
+              <li>One point, recorded in three different postures</li>
+              <li><code>W</code>·<code>P</code>·<code>R</code> stay 0 — it declares the tool axes point the way the flange does</li>
+              <li>Enough for a straight tool parallel to the flange; finish an angled tool with it and the direction stays wrong</li>
+            </ul>
+          </div>
+          <div class="alarm">
+            <p class="code">Six Point</p>
+            <p class="mean">Position + orientation — X·Y·Z and W·P·R</p>
+            <ul>
+              <li>The three points, then the orientation origin, the <code>+X</code> direction point and the <code>+Z</code> direction point</li>
+              <li>Move between the points without changing tool tilt (Cartesian or TOOL jog)</li>
+              <li>After <code>SETIND</code>, selecting <code>TOOL</code> with <code>COORD</code> and pressing <code>+Z</code> sends the tool out along its own axis</li>
+            </ul>
+          </div>
+        </div>
+
+        <p style="margin:0 0 8px;font-weight:700;color:var(--navy)">The order (R-30iB, English pendant)</p>
+        <ol class="steps">
+          <li><code>MENU</code> → <code>6 SETUP</code> → <code>F1 [TYPE]</code> → <code>Frames</code> → <code>F3 [OTHER]</code> → <code>Tool Frame</code>. The list 1–10 appears.</li>
+          <li>Cursor on the number, <code>F2 [DETAIL]</code> → <code>F2 [METHOD]</code> → <code>Three Point</code>.</li>
+          <li>Leave a name in <code>Comment</code>. A number alone will not tell you which tool it was.</li>
+          <li>Hold the tip on the reference point, <code>SHIFT</code>+<code>F5 [RECORD]</code> on each of the three postures. With all three recorded, <code>USED</code> appears.</li>
+          <li><code>PREV</code> back to the list, <code>F5 [SETIND]</code> → the number. Only this makes it the frame in use.</li>
+        </ol>
+        <p class="type-note"><strong>The check — hold the tip on a fixed point and turn the wrist.</strong> Lower the override, put the tip on a sharp reference, then in <code>JOINT</code> turn J4, J5 and J6 one at a time. If the TCP is right the tip stays stuck to that point. If it draws a circle the TCP is wrong, and if it stays on one axis but moves on the other two, the error lies along those axes.</p>
+
+        <h3 style="margin-top:26px">3-18 · Kawasaki error codes — the first letter decides what you do</h3>
+        <p class="sub">Not prefix-number like <code>SRVO-050</code> but one letter plus four digits. The letter tells you how urgent it is and whether a reset clears it.</p>
+        <div class="two-alarm" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+          <div class="alarm"><p class="code">P</p><p class="mean">Operation error</p><ul><li>Someone operated it wrongly</li><li>No effect on motion</li></ul></div>
+          <div class="alarm"><p class="code">W</p><p class="mean">Warning</p><ul><li>Not an error yet</li><li>Left alone it becomes one</li></ul></div>
+          <div class="alarm"><p class="code">E</p><p class="mean">Minor failure</p><ul><li>Remove the cause</li><li>Error reset recovers it</li></ul></div>
+          <div class="alarm"><p class="code">D</p><p class="mean">Major failure</p><ul><li>Reset does not clear it</li><li>Power OFF→ON</li></ul></div>
+        </div>
+        <p class="sub" style="margin-top:10px">A reset only works after the cause is removed. Each code states in the manual whether an error reset is <code>Acceptable</code> or <code>Non-acceptable</code>. Four steps: write the code down, read the urgency from the letter, read from the English sentence what is blocking, remove the cause and reset — if that fails, power OFF→ON; if it still fails, it is a part.</p>
+
+        <div class="quiz-head">
+          <h3>Appendix D basic check quiz — three questions</h3>
+          <p>Score <span class="quiz-score" data-score aria-live="polite">0 / 3</span></p>
+        </div>
+
+        <div class="quiz" data-quiz>
+          <article class="q" data-answer="b">
+            <p class="qnum">Q1</p>
+            <p class="qtext">While teaching you tensed up and pressed the deadman all the way. You never let go, and the robot stopped with <code>SRVO-003</code>. Why?</p>
+            <div class="opts">
+              <button type="button" class="opt" data-key="a"><span class="key" aria-hidden="true">A</span><span>The deadman has two stages, so pressing it fully sends the same signal as releasing it</span></button>
+              <button type="button" class="opt" data-key="b"><span class="key" aria-hidden="true">B</span><span>The deadman has three stages, so pressing it fully opens the circuit just as releasing does</span></button>
+              <button type="button" class="opt" data-key="c"><span class="key" aria-hidden="true">C</span><span><code>SRVO-003</code> is a servo overload alarm and has nothing to do with the deadman</span></button>
+            </div>
+            <div class="feedback" hidden>
+              <p class="verdict" data-ok="Correct." data-no="Not quite."></p>
+              <p>The deadman is not two stages but <strong>three</strong>. Pressed all the way it opens the circuit just as releasing does, cutting motor power. It must be pressed <strong>only to the middle</strong>.</p>
+              <p>Check it at line 5, <code>TP Deadman</code>, of <code>MENU → 0 NEXT → 4 STATUS → F1 [TYPE] → Safety Signal</code>. Held correctly it reads <code>FALSE</code>; released or squeezed all the way it reads <code>TRUE</code>.</p>
+              <p class="src">Source — 3-1 (three stages of the deadman) · 3-13 (the stop signal screen) · 3-12 (<code>SRVO-003</code>)</p>
+            </div>
+          </article>
+
+          <article class="q" data-answer="b">
+            <p class="qnum">Q2</p>
+            <p class="qtext">Whether it is a sealer nozzle or a welding gun, you want to pull straight along the direction the tool points. <code>JOINT</code> or <code>TOOL</code>?</p>
+            <div class="opts">
+              <button type="button" class="opt" data-key="a"><span class="key" aria-hidden="true">A</span><span><code>JOINT</code> — turning one joint at a time is the safer habit</span></button>
+              <button type="button" class="opt" data-key="b"><span class="key" aria-hidden="true">B</span><span><code>TOOL</code> — the direction the tool points becomes “forward”, so “10 mm along the nozzle” is literally 10 mm</span></button>
+              <button type="button" class="opt" data-key="c"><span class="key" aria-hidden="true">C</span><span><code>WORLD</code> — the world frame is always the reference</span></button>
+            </div>
+            <div class="feedback" hidden>
+              <p class="verdict" data-ok="Correct." data-no="Not quite."></p>
+              <p><code>TOOL</code> (tool on Kawasaki). <code>JOINT</code> turns one joint at a time, so the same key goes in a completely different direction depending on the robot’s posture.</p>
+              <p>Check the current frame in the status line before pressing a key. Changing the frame drops the FANUC override to 10%, so check the speed first after changing.</p>
+              <p class="src">Source — 3-7 (the three frames) · 3-10 (the five FANUC frames)</p>
+            </div>
+          </article>
+
+          <article class="q" data-answer="b">
+            <p class="qnum">Q3</p>
+            <p class="qtext">You gave <code>CNT 100</code> at a weld spot and at the last point where the clamp closes. Why the defect or the collision?</p>
+            <div class="opts">
+              <button type="button" class="opt" data-key="a"><span class="key" aria-hidden="true">A</span><span><code>CNT 100</code> means stop 100 mm short of the point</span></button>
+              <button type="button" class="opt" data-key="b"><span class="key" aria-hidden="true">B</span><span><code>CNT</code> is accuracy, not distance — <code>CNT100</code> moves on to the next line before touching the point</span></button>
+              <button type="button" class="opt" data-key="c"><span class="key" aria-hidden="true">C</span><span><code>CNT 100</code> is maximum speed, so the path grazes the jig</span></button>
+            </div>
+            <div class="feedback" hidden>
+              <p class="verdict" data-ok="Correct." data-no="Not quite."></p>
+              <p><code>CNT</code> is accuracy, not distance. <code>CNT100</code> moves on to the next line <strong>before touching</strong> the point. So the clamp closes on nothing, the weld fires a little off position, and the path can graze a jig. Points like this are <code>FINE</code> (accuracy 1 on Kawasaki).</p>
+              <p>The order comes before the number. Split the section into “a place that must stop” and “a place that passes” and then choose the value.</p>
+              <p class="src">Source — 3-11 (the <code>CNT</code> field case) · 5-4 (accuracy) · 6-12 (accuracy values)</p>
+            </div>
+          </article>
+
+          <div class="quiz-foot">
+            <p data-done hidden>All three answered. The thirteen questions and five missions are in Appendix D of the book.</p>
+            <p></p>
+            <button type="button" class="btn btn-ghost btn-sm" data-reset>Reset</button>
+          </div>
+        </div>
+
+        <p class="hero-note" style="margin-top:18px">
+          Want more before deciding? The 15-page free sample PDF — tool frame, Kawasaki error codes, glossary and the basic quiz — is on Gumroad at $0:
+          <a href="#buy" data-buy="gumroadSampleUrl" data-lang="en" data-keep-label="yes">Download the free sample PDF</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ buy ============ -->
+  <section id="buy" aria-labelledby="buy-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Get the book</p>
+        <h2 id="buy-title">Buy</h2>
+        <p>English and the other language editions are on Gumroad; the Korean edition is on Kmong. All are digital PDFs, downloaded right after payment.</p>
+      </div>
+      <div class="buy-grid">
+        <div class="buy">
+          <p class="where">International · Gumroad</p>
+          <h3>Field Guide to Industrial Robot Commissioning and Teaching</h3>
+          <p class="price"><b>$19</b> · 246-page PDF (English)</p>
+          <ul>
+            <li>Chapters 1–7 for year 0–1, Part 2 Chapter 8 for year 2–3</li>
+            <li>Appendix D — 13 basic check questions, 5 missions, 8 pop quiz questions</li>
+            <li>167 pendant screens, 14 diagrams, 15 field photographs</li>
+            <li>11 language editions: English (US·UK), 日本語, Español, Português, Deutsch, Italiano, Français, हिन्दी, 中文 简体·繁體</li>
+          </ul>
+          <a class="btn btn-primary" href="#buy" data-buy="gumroadUrl" data-external="yes" data-lang="en" data-keep-label="yes">Get it on Gumroad</a>
+          <p class="note">This button goes live as soon as the product page opens.</p>
+        </div>
+        <div class="buy">
+          <p class="where">Korean edition · Kmong</p>
+          <h3>자동화로봇 시운전·티칭 현장 생존 가이드</h3>
+          <p class="price"><b>19,000 KRW</b> · 241-page PDF (Korean)</p>
+          <ul>
+            <li>The same book in the author’s first language, Korean field terms kept as they are spoken on the line</li>
+            <li>For Korean-speaking engineers on the same line</li>
+            <li>Sold through Kmong, Korea’s freelance marketplace</li>
+          </ul>
+          <a class="btn btn-ghost" href="#buy" data-buy="kmong" data-external="yes" data-lang="en" data-keep-label="yes">Korean edition on Kmong</a>
+          <p class="note">This button goes live as soon as the product page opens.</p>
+        </div>
+      </div>
+
+      <div id="editions" style="margin-top:34px">
+        <h3 style="color:var(--navy);margin:0 0 6px;font-size:18px">PDF editions</h3>
+        <p style="margin:0;color:var(--muted);font-size:14.5px">The same content with only the body localised. Each link opens here once the product is live.</p>
+        <ul class="lang-list">
+          <li>English (US)</li>
+          <li>English (UK)</li>
+          <li>日本語</li>
+          <li>Español</li>
+          <li>Português</li>
+          <li>Deutsch</li>
+          <li>Italiano</li>
+          <li>Français</li>
+          <li>हिन्दी</li>
+          <li>中文 · 简体</li>
+          <li>中文 · 繁體</li>
+          <li class="soon">Русский — in progress</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ faq ============ -->
+  <section class="soft" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Questions</p>
+        <h2 id="faq-title">Before you buy</h2>
+      </div>
+      <div class="faq">
+        <details class="qa">
+          <summary>I have never touched a robot. Is it readable?</summary>
+          <div class="a"><p>Chapters 1–7 are written for year 0–1. Chapter 3 starts with holding a pendant for the first time, and the basic check quiz in Appendix D is designed to be answered at a desk before standing in front of a robot. Chapter 8 onwards is year 2–3 material.</p></div>
+        </details>
+        <details class="qa">
+          <summary>Which robots does it cover?</summary>
+          <div class="a"><p>FANUC R-30iB (pendant, PMC, mastering, <code>SRVO</code> alarms) and Kawasaki E series (K-Logic, E/D error codes, tool registration), on spot welding and sealing lines with servo guns and positioners. The two makers are kept side by side throughout, so knowing one lets you read the other.</p></div>
+        </details>
+        <details class="qa">
+          <summary>What format is it?</summary>
+          <div class="a"><p>A PDF. The English edition is 246 pages, the Korean edition 241. Read it on a PC or tablet, print it if you want a paper copy on the desk. There is no printed edition.</p></div>
+        </details>
+        <details class="qa">
+          <summary>Are the photographs safe to publish?</summary>
+          <div class="a"><p>Customer names, unit labels, vehicle codes and program names are masked or cropped. Korean UI inside the pendant screens is left as it was photographed, with an English gloss in the caption.</p></div>
+        </details>
+        <details class="qa">
+          <summary>Refunds and questions?</summary>
+          <div class="a"><p>Payment and refunds follow the policy of the store you buy from (Gumroad or Kmong). Content questions can go to the seller through the product page.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p style="margin:0"><strong>Kroong</strong> · Field Guide to Industrial Robot Commissioning and Teaching · v1.1 · 2026</p>
+    <p style="margin:0">Written from field notes. Questions go through the seller message on the product page.</p>
+    <p class="fine">FANUC and Kawasaki and their product names are trademarks of their respective owners. This book and this page are an independent work, not affiliated with either company.</p>
+  </div>
+</footer>
+
+<script src="../assets/config.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

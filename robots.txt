@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kh010419-creator.github.io/robot-commissioning-ebook/sitemap.xml
