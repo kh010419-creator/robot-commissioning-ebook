@@ -314,6 +314,9 @@ button.opt.wrong .key { background: #c05353; color: #fff; }
   padding: 5px 11px; color: #3b4757; background: #fff;
 }
 .lang-list li.soon { color: var(--muted); background: #f7f8fb; border-style: dashed; }
+.lang-list li.is-soon { color: var(--muted); background: #f7f8fb; border-style: dashed; }
+.lang-list li a { color: inherit; text-decoration: none; display: block; }
+.lang-list li a:hover { text-decoration: underline; }
 
 /* ---------- faq ---------- */
 

@@ -63,6 +63,26 @@
     }
   });
 
+  /* ---------- 2b. per-language edition links ---------- */
+  document.querySelectorAll('[data-edition]').forEach(function (el) {
+    var code = el.getAttribute('data-edition');
+    var url = cfg.editions && cfg.editions[code];
+    var li = el.closest('li') || el;
+    if (url && typeof url === 'string' && url.trim() !== '') {
+      el.setAttribute('href', url.trim());
+      el.setAttribute('target', '_blank');
+      el.setAttribute('rel', 'noopener noreferrer');
+      li.classList.remove('is-soon');
+    } else {
+      el.setAttribute('aria-disabled', 'true');
+      el.removeAttribute('target');
+      li.classList.add('is-soon');
+      var lang = el.getAttribute('data-lang') || 'ko';
+      var suffix = lang === 'en' ? ' — coming soon' : ' — 준비 중';
+      if (el.textContent.indexOf('—') === -1) el.textContent += suffix;
+    }
+  });
+
   /* ---------- 3. sample quiz ---------- */
   var quiz = document.querySelector('[data-quiz]');
   if (!quiz) return;
