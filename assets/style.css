@@ -22,6 +22,10 @@
 
 html { scroll-behavior: smooth; }
 
+/* anchored sections should not hide under the sticky header */
+[id] { scroll-margin-top: 78px; }
+@media (max-width: 560px) { [id] { scroll-margin-top: 70px; } }
+
 body {
   margin: 0;
   background: var(--bg);
