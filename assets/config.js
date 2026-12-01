@@ -5,7 +5,7 @@
 window.EBOOK_CONFIG = {
   kmongUrl: "",          // e.g. "https://kmong.com/gig/123456"
   gumroadUrl: "https://7070553352872.gumroad.com/l/robot-commissioning-en",
-  gumroadSampleUrl: "",  // $0 sample PDF on Gumroad, e.g. "https://7070553352872.gumroad.com/l/sample"
+  gumroadSampleUrl: "https://7070553352872.gumroad.com/l/sample-en-free",  // $0 sample PDF on Gumroad
 
   /* One Gumroad product per language edition (published 2026-11-30). */
   editions: {
@@ -19,6 +19,7 @@ window.EBOOK_CONFIG = {
     "ja": "https://7070553352872.gumroad.com/l/robot-commissioning-ja",
     "zh-cn": "https://7070553352872.gumroad.com/l/robot-commissioning-zh-cn",
     "zh-tw": "https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw",
-    "hi": "https://7070553352872.gumroad.com/l/robot-commissioning-hi"
+    "hi": "https://7070553352872.gumroad.com/l/robot-commissioning-hi",
+    "ru": "https://7070553352872.gumroad.com/l/robot-commissioning-ru"
   }
 };
