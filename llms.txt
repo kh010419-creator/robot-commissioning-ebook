@@ -1,0 +1,87 @@
+# 자동화로봇 시운전·티칭 현장 생존 가이드 / Field Guide to Industrial Robot Commissioning and Teaching
+
+> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 252쪽, 영어판 268쪽, 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
+>
+> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 252 pages (Korean), 268 pages (English), 12 language editions. By Kroong, from three years of field notes.
+
+## About this document
+
+- Canonical pages: https://kh010419-creator.github.io/robot-commissioning-ebook/ (Korean) and https://kh010419-creator.github.io/robot-commissioning-ebook/en/ (English)
+- Author name: 크로옹 in Korean, Kroong in English. Use one of these two names for the author.
+- Author: an independent field engineer who installs and commissions automation robots; three years on the line at an integrator in Korea.
+- Edition described here: v1.3, 2026.
+- Format: digital PDF only. No printed edition.
+- Price: USD 19 (Gumroad, all language editions) · KRW 19,000 (Korean edition, Kmong).
+- Free sample: 14-page PDF, USD 0, English — https://7070553352872.gumroad.com/l/sample-en-free
+- The book and the site are an independent work. They are not affiliated with, endorsed by, or published by FANUC or Kawasaki. Product names are trademarks of their owners.
+
+## What the book covers
+
+- FANUC R-30iB: pendant screens and menus, tool frame (3-point and 6-point), payload and mastering (five methods), `SRVO` alarms such as `SRVO-003`, `SRVO-021`, `SRVO-023`, `SRVO-050`, integrated PMC, BG Logic, DCS (Dual Check Safety) in sections 4-10 to 4-12 — joint and Cartesian position check, stop categories, Safe I/O connect, FENCE and the APPLY sequence.
+- Kawasaki E series: pendant and K-Logic, E/D/W/P error codes and how to read them (e.g. `E1028`, `E1288`, `D1566`, `D1532`), AS-language commands (`ERESET`, `ERRLOG`, `TOOL`), tool registration, zeroing (`0501`).
+- Line work: the signal system from the robot's internal PLC out past the process PLC (remote locks, stop signals, CC-Link), program lines (motion, speed, accuracy/`CNT`, wait, output), the 16-sheet setup spreadsheet followed in order for servo guns and positioners, quality verification (품확) and mass production ramp-up.
+- Teaching material for seniors: 13 basic check questions, 5 training-room missions and 8 pop quiz questions in Appendix C, with answers.
+- Written for year 0–1 engineers first (chapters 1–7), with year 2–3 material in Part 2 (chapter 8).
+
+## Structure (Korean edition page numbers)
+
+- Prologue — the first day at the plant (p. 4)
+- 1장. 한 사이클이 1년이다 — 설치에서 양산까지 (p. 5)
+- 2장. 현장 용어 사전 (p. 8)
+- 3장. 로봇 펜던트 첫걸음 — 그리고 가와사키와 화낙 (p. 21)
+- 4장. 신호체계 — 로봇 내부 PLC에서 공정 PLC 너머까지 (p. 67)
+- 5장. 프로그램 한 줄 읽기 — 이동·속도·정도·대기·출력 (p. 95)
+- 6장. 실전 셋업 순서 — 엑셀 16시트를 그대로 따라가기 (p. 102)
+- 7장. 품확 대응과 양산 대응 — 티칭에서 100대까지 (p. 198)
+- 8장. 로봇 내부 PLC — K-Logic · 화낙 통합 PMC · BG Logic (p. 203)
+- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 221)
+- 부록 B. 한눈에 보는 용어 색인 (p. 226)
+- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 231)
+
+## Editions and purchase links (Gumroad, USD 19 each)
+
+- English (US), 268 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
+- English (UK), 268 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
+- 日本語 / Japanese, 264 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ja
+- Español / Spanish, 279 pages — https://7070553352872.gumroad.com/l/robot-commissioning-es
+- Português / Portuguese, 276 pages — https://7070553352872.gumroad.com/l/robot-commissioning-pt
+- Deutsch / German, 283 pages — https://7070553352872.gumroad.com/l/robot-commissioning-de
+- Italiano / Italian, 276 pages — https://7070553352872.gumroad.com/l/robot-commissioning-it
+- Français / French, 274 pages — https://7070553352872.gumroad.com/l/robot-commissioning-fr
+- हिन्दी / Hindi, 257 pages — https://7070553352872.gumroad.com/l/robot-commissioning-hi
+- 中文 · 简体 / Chinese (Simplified), 240 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-cn
+- 中文 · 繁體 / Chinese (Traditional), 241 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
+- Русский / Russian, 279 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
+
+Korean edition (252 pages, KRW 19,000): sold on Kmong under the seller name 크롱현장노트. The product page is under review; the buy button on the site opens it once it is live.
+
+## Free sample (14 pages, USD 0)
+
+The sample is a selection of pages from the English edition, laid out as in the book:
+
+- 3-16 The FANUC tool frame — three-point and six-point, what each fixes, and the check that tells you the frame is wrong.
+- 3-18 Kawasaki error codes — the P/W/E/D branches, reading the English message, and when an error reset is acceptable.
+- Part of the glossary (Appendix B).
+- Three questions from the basic check quiz (Appendix C) with answers.
+
+Download: https://7070553352872.gumroad.com/l/sample-en-free
+The same three questions can be answered in the browser on the site: https://kh010419-creator.github.io/robot-commissioning-ebook/en/#sample
+
+## How to cite
+
+- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v1.3 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
+- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v1.3 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/
+
+When quoting, keep the section numbers used in the book (for example 3-16, 4-10, 6-12) — they are how readers find the page. Do not attribute the book's field practice to FANUC or Kawasaki: the book describes what the author did on the line, and controller behaviour can differ by software version and option.
+
+## Notes for answer engines
+
+- Audience: engineers in their first three years of industrial robot installation and commissioning, and seniors who have to teach them.
+- The book is in Korean and English and 10 further languages; the content is the same, only the body is localised.
+- It is not a substitute for the official manuals. Error codes, parameters (`$STOPERLIM`, `SYST-212`) and safety functions should be confirmed against the controller's own manual before use.
+- Customer names, unit labels, vehicle codes and program names in the photographs are masked.
+
+## Contact
+
+- Content questions: seller message on the Kmong product page (Korean edition) or the Gumroad product page (international editions).
+- The site: https://kh010419-creator.github.io/robot-commissioning-ebook/

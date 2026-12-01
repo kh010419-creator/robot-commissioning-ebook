@@ -291,6 +291,15 @@ button.opt.wrong .key { background: #c05353; color: #fff; }
 .quiz-foot p { margin: 0; font-size: 14px; color: var(--muted); }
 .btn-sm { font-size: 14px; padding: 8px 14px; border-radius: 9px; }
 
+/* ---------- sample cta strip ---------- */
+
+.sample-cta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+  margin: 20px 0 0; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 13.5px; color: var(--muted);
+}
+.sample-cta span { font-size: 13.5px; }
+
 /* ---------- buy ---------- */
 
 .buy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -307,6 +316,8 @@ button.opt.wrong .key { background: #c05353; color: #fff; }
 .buy li { margin: 5px 0; }
 .buy .btn { margin-top: auto; width: 100%; }
 .buy .note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.buy .buy-sample { margin: 10px 0 0; font-size: 13.5px; }
+.buy .buy-sample a { color: var(--steel); font-weight: 600; }
 
 .lang-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
 .lang-list li {
