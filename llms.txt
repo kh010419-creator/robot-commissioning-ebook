@@ -1,8 +1,8 @@
 # 자동화로봇 시운전·티칭 현장 생존 가이드 / Field Guide to Industrial Robot Commissioning and Teaching
 
-> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 252쪽, 영어판 268쪽, 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
+> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 365쪽, 영어판 272쪽, 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
 >
-> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 252 pages (Korean), 268 pages (English), 12 language editions. By Kroong, from three years of field notes.
+> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 365 pages (Korean), 272 pages (English), 12 language editions. By Kroong, from three years of field notes.
 
 ## About this document
 
@@ -53,9 +53,9 @@
 - 中文 · 繁體 / Chinese (Traditional), 241 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
 - Русский / Russian, 279 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
 
-Korean edition (252 pages, KRW 19,000): sold on Kmong under the seller name 크롱현장노트. The product page is under review; the buy button on the site opens it once it is live.
+Korean edition (365 pages, KRW 19,000): sold on Kmong under the seller name 크롱현장노트. The product page is under review; the buy button on the site opens it once it is live.
 
-## Free sample (14 pages, USD 0)
+## Free sample (16 pages, USD 0)
 
 The sample is a selection of pages from the English edition, laid out as in the book:
 
