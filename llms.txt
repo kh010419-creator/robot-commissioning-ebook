@@ -1,8 +1,8 @@
 # 자동화로봇 시운전·티칭 현장 생존 가이드 / Field Guide to Industrial Robot Commissioning and Teaching
 
-> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 406쪽(v2.6), 영어판 392쪽(v2.4), 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
+> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 419쪽(v2.7), 영어판 433쪽(v2.7), 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
 >
-> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 406 pages (Korean, v2.6), 392 pages (English, v2.4), 12 language editions. By Kroong, from three years of field notes.
+> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 419 pages (Korean, v2.7), 433 pages (English, v2.7), 12 language editions. By Kroong, from three years of field notes.
 
 ## About this document
 
@@ -25,7 +25,7 @@
 - Teaching material for seniors: 13 basic check questions, 5 training-room missions and 8 pop quiz questions in the appendix, with answers.
 - Written for year 0–1 engineers first (chapters 1–7), with year 2–3 material in Part 2 (chapters 8–11).
 
-## Structure (Korean edition, v2.6, 406 pages)
+## Structure (Korean edition, v2.7, 419 pages)
 
 - Prologue — the first day at the plant (p. 5)
 - 1장. 한 사이클이 1년이다 — 설치에서 양산까지 (p. 6)
@@ -40,15 +40,22 @@
 - 9장. 위치 연산과 시프트 (p. 262)
 - 10장. 외부 통신 — 필드버스와 소켓 (p. 298)
 - 11장. 시뮬레이션과 트러블슈팅 (p. 328)
-- Part 3 (12장) — 공정과 품질: 스폿 용접과 실러 (p. 352)
-- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 365)
-- 부록 B. 한눈에 보는 용어 색인 (p. 370)
-- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 384)
+- Part 3 (12장) — 공정과 품질: 스폿 용접(12-1)과 실러(12-2) (p. 351)
+- 12장. 공정 제어 — 스폿 용접 · 실러 (p. 352)
+- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 377)
+- 부록 B. 한눈에 보는 용어 색인 (p. 382)
+- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 397)
+
+## What is new in v2.7 (2026-12-14)
+
+- Part 3 opens: Chapter 12, process control — spot welding (12-1: FANUC SpotTool+ `SPOT`·`SD`·`P`·`S`·`ED`, `SPOT-007`~`012`, `SYSSPOT.SV` backup against Kawasaki R-CODE, auxiliary 0605, `WS`·`CC`·`W1~2` signals, `E5004`·`E5018`·`E5019`) and the sealer (12-2: `SS`/`SE`·`GUNON`/`GUNOFF`, bead `A = Q ÷ v`, `TCPP`/`PROG`/`CONST`, gun timing signs and the 100 ms rule, `SEAL-000`~`121`, `E6009`·`E6011`).
+- 8 four-cut comics, 12 chapter quizzes ("If I were the team leader?") and 34 magazine boxes (3-second memory, top-3 never-to-do, pocket checklists, pop quizzes) are in the Korean and English editions.
+- Diagram count 30 → 31 (Figure 12-1, Figure 12-2).
 
 ## Editions and purchase links (Gumroad, USD 19 each)
 
-- English (US), 392 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
-- English (UK), 392 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
+- English (US), 433 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
+- English (UK), 433 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
 - 日本語 / Japanese, 388 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ja
 - Español / Spanish, 408 pages — https://7070553352872.gumroad.com/l/robot-commissioning-es
 - Português / Portuguese, 403 pages — https://7070553352872.gumroad.com/l/robot-commissioning-pt
@@ -60,7 +67,7 @@
 - 中文 · 繁體 / Chinese (Traditional), 340 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
 - Русский / Russian, 422 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
 
-Korean edition (406 pages, v2.6, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
+Korean edition (419 pages, v2.7, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
 
 ## Free sample (14 pages, USD 0)
 
@@ -76,8 +83,8 @@ The same three questions can be answered in the browser on the site: https://kh0
 
 ## How to cite
 
-- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v2.4 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
-- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v2.6 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/
+- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v2.7 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
+- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v2.7 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/
 
 When quoting, keep the section numbers used in the book (for example 3-16, 4-10, 8-8, 11-2) — they are how readers find the page. Do not attribute the book's field practice to FANUC or Kawasaki: the book describes what the author did on the line, and controller behaviour can differ by software version and option.
 
