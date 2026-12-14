@@ -12,7 +12,7 @@
 - Edition described here: Korean v2.9 and English v2.9; the other ten languages are at v2.4, 2026.
 - Format: digital PDF only. No printed edition.
 - Price: USD 19 (Gumroad, all language editions) · KRW 19,000 (Korean edition, Kmong).
-- Free sample: 14-page PDF, USD 0, English — https://7070553352872.gumroad.com/l/sample-en-free
+- Free sample: 15-page PDF, USD 0, English — https://7070553352872.gumroad.com/l/sample-en-free
 - The book and the site are an independent work. They are not affiliated with, endorsed by, or published by FANUC or Kawasaki. Product names are trademarks of their owners.
 
 ## What the book covers
@@ -71,7 +71,7 @@
 
 Korean edition (445 pages, v2.9, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
 
-## Free sample (14 pages, USD 0)
+## Free sample (15 pages, USD 0)
 
 The sample is a selection of pages from the English edition, laid out as in the book:
 
