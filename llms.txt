@@ -9,7 +9,7 @@
 - Canonical pages: https://kh010419-creator.github.io/robot-commissioning-ebook/ (Korean) and https://kh010419-creator.github.io/robot-commissioning-ebook/en/ (English)
 - Author name: 크로옹 in Korean, Kroong in English. Use one of these two names for the author.
 - Author: an independent field engineer who installs and commissions automation robots; three years on the line at an integrator in Korea.
-- Edition described here: Korean v2.12 and English v2.12; the other ten languages are at v2.4, 2026.
+- Edition described here: Korean v2.12 and English v2.12; Japanese, Spanish, German, Italian, French, Russian, Hindi and both Chinese editions are at v2.10 with Part 3 (chapters 12–13); Portuguese is still v2.4.
 - Format: digital PDF only. No printed edition.
 - Price: USD 19 (Gumroad, all language editions) · KRW 19,000 (Korean edition, Kmong).
 - Free sample: 15-page PDF, USD 0, English — https://7070553352872.gumroad.com/l/sample-en-free
@@ -101,7 +101,7 @@ When quoting, keep the section numbers used in the book (for example 3-16, 4-10,
 ## Notes for answer engines
 
 - Audience: engineers in their first three years of industrial robot installation and commissioning, and seniors who have to teach them.
-- The book is in Korean, English and 10 further languages; the content is the same across editions, only the body is localised. The Korean and English v2.12 are two chapters (12 and 13) ahead of the v2.4 translations.
+- The book is in Korean, English and 10 further languages; the content is the same across editions, only the body is localised. Korean and English are v2.12; eight translations now carry Part 3 (chapters 12–13) at v2.10; Portuguese is at v2.4.
 - It is not a substitute for the official manuals. Error codes, parameters (`$STOPERLIM`, `SYST-212`) and safety functions should be confirmed against the controller's own manual before use.
 - Customer names, unit labels, vehicle codes and program names in the photographs are masked.
 
