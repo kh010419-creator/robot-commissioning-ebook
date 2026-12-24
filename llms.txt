@@ -1,15 +1,15 @@
 # 자동화로봇 시운전·티칭 현장 생존 가이드 / Field Guide to Industrial Robot Commissioning and Teaching
 
-> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 554쪽(v2.18), 영어판 576쪽(v2.18), 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
+> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 566쪽(v2.19), 영어판 590쪽(v2.19), 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
 >
-> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 554 pages (Korean, v2.18), 576 pages (English, v2.18), 12 language editions. By Kroong, from three years of field notes.
+> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 566 pages (Korean, v2.19), 590 pages (English, v2.19), 12 language editions. By Kroong, from three years of field notes.
 
 ## About this document
 
 - Canonical pages: https://kh010419-creator.github.io/robot-commissioning-ebook/ (Korean) and https://kh010419-creator.github.io/robot-commissioning-ebook/en/ (English)
 - Author name: 크로옹 in Korean, Kroong in English. Use one of these two names for the author.
 - Author: an independent field engineer who installs and commissions automation robots; three years on the line at an integrator in Korea.
-- Edition described here: Korean v2.18 and English v2.18; Japanese, Spanish, German, Italian, French, Russian, Hindi and both Chinese editions are at v2.18 too (Part 3 included); Portuguese v2.18 PDF is prepared but has no Gumroad product yet.
+- Edition described here: Korean v2.19 and English v2.19; Japanese, Spanish, German, Italian, French, Russian, Hindi and both Chinese editions are at v2.19 too (Part 3 included); Portuguese v2.19 PDF is prepared but has no Gumroad product yet.
 - Format: digital PDF only. No printed edition.
 - Price: USD 19 (Gumroad, all language editions) · KRW 19,000 (Korean edition, Kmong).
 - Free sample: 20-page PDF, USD 0, English — https://7070553352872.gumroad.com/l/sample-en-free
@@ -21,11 +21,11 @@
 - Kawasaki E series: pendant and K-Logic, E/D/W/P error codes and how to read them (e.g. `E1028`, `E1288`, `D1566`, `D1532`), AS-language commands (`ERESET`, `ERRLOG`, `TOOL`), tool registration, zeroing (`0501`).
 - Line work: the signal system from the robot's internal PLC out past the process PLC (remote locks, stop signals, CC-Link), program lines (motion, speed, accuracy/`CNT`, wait, output), the 16-sheet setup spreadsheet followed in order for servo guns and positioners, quality verification (품확) and mass production ramp-up.
 - Part 2 (chapters 8–11): K-Logic/DREGS/PTS/NTS/TMR beside FANUC integrated PMC and BG Logic; coordinated motion with a positioner (CD pair, equivalent radius, alarm codes); position arithmetic (`SHIFT`·`DECOMPOSE` against `PR[]`·`OFFSET`, `FRAME`·`BASE`·`TOOL` against `UFRAME`·`UTOOL`, palletising); external communication (CC-Link · EtherNet/IP mapping, socket TCP/UDP, KAREL `R648`, Host Comm); offline simulation (RoboGuide, K-ROSET) and the five-step narrowing order for a line that will not run.
-- Korean v2.18 and English v2.18 have Part 3 chapters 12–13 (spot welding, the sealer including 3D bead vision inspection, the flow command curve and the metering pump pressure wave, and arc welding (MIG/MAG) — transfer modes, wire feeding, arc monitor — and process data — reading the evidence the robot leaves behind in 13-1, and keeping it in 13-2: FANUC Auto Backup, the diagnostic log, `$ER_NOHIS`, error and edit logs, Kawasaki `SHUTDOWN`/`TRACE`, and four-cell traceability) and, for readability, twenty four-panel comics, thirteen chapter-opening quizzes, and magazine-style boxes (3-second memory cards, "absolute no" warnings, pocket checklists).
+- Korean v2.19 and English v2.19 have Part 3 chapters 12–13 (spot welding, the sealer including 3D bead vision inspection, the flow command curve and the metering pump pressure wave, and arc welding (MIG/MAG) — transfer modes, wire feeding, arc monitor — analog output in Chapter 10 (10-3: 1TW/1UR board, DIP switches, `SETOUTDA`·`OUTDA`, FANUC AO, Figure 10-3), and process data — reading the evidence the robot leaves behind in 13-1, and keeping it in 13-2: FANUC Auto Backup, the diagnostic log, `$ER_NOHIS`, error and edit logs, Kawasaki `SHUTDOWN`/`TRACE`, and four-cell traceability) and, for readability, twenty four-panel comics, thirteen chapter-opening quizzes, and magazine-style boxes (3-second memory cards, "absolute no" warnings, pocket checklists).
 - Teaching material for seniors: 13 basic check questions, 5 training-room missions and 8 pop quiz questions in the appendix, with answers.
 - Written for year 0–1 engineers first (chapters 1–7), with year 2–3 material in Part 2 (chapters 8–11).
 
-## Structure (Korean edition, v2.18, 554 pages)
+## Structure (Korean edition, v2.19, 566 pages)
 
 - Prologue — the first day at the plant (p. 6)
 - 1장. 한 사이클이 1년이다 — 설치에서 양산까지 (p. 7)
@@ -38,21 +38,26 @@
 - Part 2 (8~11장) — 로봇 내부 PLC · 위치 연산 · 외부 통신 · 시뮬레이션/트러블슈팅 (p. 242)
 - 8장. 로봇 내부 PLC — K-Logic · 화낙 통합 PMC · BG Logic (p. 243)
 - 9장. 위치 연산과 시프트 (p. 288)
-- 10장. 외부 통신 — 필드버스와 소켓 (p. 325)
-- 11장. 시뮬레이션과 트러블슈팅 — 11-2 알람 접두어 10초 지도 (그림 11-3) (p. 356)
-- Part 3 (12~13장) — 공정과 품질: 스폿 용접(12-1) · 실러(12-2) · 아크 용접(12-3) · 품질 데이터(13-1) (p. 394)
-- 12장. 공정 제어 — 스폿 용접 · 실러 · 3D 비드 비전 검사 · 유량 지령 곡선 (그림 12-4) · 압력 파형 (그림 12-5) · 아크 용접 (그림 12-6) (p. 395)
-- 13장. 공정 데이터 — 로봇이 남긴 증거 읽는 법 (p. 469)
-- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 503)
-- 부록 B. 한눈에 보는 용어 색인 (p. 508)
-- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 532)
+- 10장. 외부 통신 — 필드버스와 소켓 · 아날로그 출력 (그림 10-3) (p. 325)
+- 11장. 시뮬레이션과 트러블슈팅 — 11-2 알람 접두어 10초 지도 (그림 11-3) (p. 367)
+- Part 3 (12~13장) — 공정과 품질: 스폿 용접(12-1) · 실러(12-2) · 아크 용접(12-3) · 품질 데이터(13-1) (p. 405)
+- 12장. 공정 제어 — 스폿 용접 · 실러 · 3D 비드 비전 검사 · 유량 지령 곡선 (그림 12-4) · 압력 파형 (그림 12-5) · 아크 용접 (그림 12-6) (p. 406)
+- 13장. 공정 데이터 — 로봇이 남긴 증거 읽는 법 (p. 480)
+- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 514)
+- 부록 B. 한눈에 보는 용어 색인 (p. 519)
+- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 544)
 
 ## What was new in v2.16 (2026-12-22)
 
 - 12-2 expanded — **the flow command curve**: follow the speed, a beat ahead. Fixed flow against speed-proportional (TCPP) bead thickness at a corner and ramp (2.5× at 200 mm/s, 6.3× just after start); the slope (`10 V ÷ 500 mm/s = 0.02 V/(mm/s)`, FANUC's five flow calculation items, Nordson Pro-Meter "top speed +10 V, 80% = 8 V", Kawasaki `FLOWRATE` speed output mode and auxiliary 12-02 `linearizer table`, 1TW/1UR analog output board, `Flow rate control` calibration); offset and clamps (`Flow Rate Bias`, `Minimum Flow Command`, AOUT Type II 0~10 V / Type III 1~5 V, pump capacity check); anticipation time (`Equip. ant-time`, 80 ms lag = 40 mm before at 500 mm/s and 16 mm at 200 mm/s, `Eq. additn ant-time`, `$TCPPIR.$TCDELAY`, `TCPP-009`·`011`·`018`·`019`·`071`·`070`·`072`·`073`); lead opening and closing at start and end (Nordson EFD `Settling Distance`·`Shutoff Distance`·`Pre-move Delay`, `Gun on/off ant-time`·`GS`·`GUNONTIMER`, `SEAL-021` 100 ms rule, `SEAL-131` cold start); corner adjustment (`Correction bias`, `Bead shaping`); test-bead order. New Figure 12-4 (`ebook-img-ch12-tcpp-curve.png`, English `-en.png`).
 - Korean 523 pages, English 542 pages, 39 diagrams. All ten translations are at v2.16.
 
-## What is new in v2.18 (2026-12-24)
+## What is new in v2.19 (2026-12-25)
+
+- 10-3 added — **analog output**: sending a scale down 0~10V. The Kawasaki 1TW/1UR board (4 channels on the 32/32 digital board, 12-bit, max 3mA, 22Ω), CN1 8-pin wiring (CH1 1(+)·2(−) to CH4 7·8, WAGO 733-108/KM, shielded twisted pair, 20cm from welding cables), DIP switches SW1 (board address) and SW2~SW5 (0~10V / 0~15V / −10~+10V), `IOBOARD_STATUS` channel order, the minimum voltage at power-on (−10V in the ±10V range, about 30s — diode protection), `SETOUTDA` (logic 1 for 1TW/1UR, 12 bits, max/min voltage) and `OUTDA`·`DAOFFSET`, and on the FANUC side AO rack·slot·channel, per-module counts (process I/O 0V=0·+15V=3413·+18V=4095, MODEL A ADA02A ±2000=±10V — 10V ≈ 2275), 1 analog point = 16 digital points, `INTP-205`·`IB-S-500`·`502`·`E1139`. New Figure 10-3 (`ebook-img-ch10-analog-output.png`, English `-en.png`).
+- Korean 566 pages, English 590 pages, 42 diagrams. All ten translations are at v2.19.
+
+## What was new in v2.18 (2026-12-24)
 
 - 12-3 added — **arc welding (MIG/MAG)**: the wire melts and fills the plate. Transfer modes (short-circuit · globular · spray · pulse · CMT) and transition current, WFS·voltage·CTWD (stick-out), wire-feed trouble (burn-back · wire stick · bird-nest · contact tip keyhole, seven-step reverse check from torch tip to spool), FANUC `ARC` alarms and the `Arc Abnormal Monitor`·`Arc Weld Log`, Kawasaki `E65xx` and auxiliary 1401–1407. New Figure 12-6 (`ebook-img-ch12-arc-transfer.png`, English `-en.png`).
 - Korean 554 pages, English 576 pages, 41 diagrams. All ten translations are at v2.18.
@@ -93,20 +98,20 @@
 - 20 four-cut comics, 13 chapter quizzes ("If I were the team leader?") and the magazine boxes (3-second memory, top-3 never-to-do, pocket checklists, pop quizzes) are in the Korean and English editions.
 ## Editions and purchase links (Gumroad, USD 19 each)
 
-- English (US), 576 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
-- English (UK), 576 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
-- 日本語 / Japanese, 562 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ja
-- Español / Spanish, 582 pages — https://7070553352872.gumroad.com/l/robot-commissioning-es
-- Português / Portuguese, 572 pages (no Gumroad product yet) — https://7070553352872.gumroad.com/l/robot-commissioning-pt
-- Deutsch / German, 607 pages — https://7070553352872.gumroad.com/l/robot-commissioning-de
-- Italiano / Italian, 578 pages — https://7070553352872.gumroad.com/l/robot-commissioning-it
-- Français / French, 582 pages — https://7070553352872.gumroad.com/l/robot-commissioning-fr
-- हिन्दी / Hindi, 522 pages — https://7070553352872.gumroad.com/l/robot-commissioning-hi
-- 中文 · 简体 / Chinese (Simplified), 478 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-cn
-- 中文 · 繁體 / Chinese (Traditional), 478 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
-- Русский / Russian, 617 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
+- English (US), 590 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
+- English (UK), 590 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
+- 日本語 / Japanese, 578 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ja
+- Español / Spanish, 596 pages — https://7070553352872.gumroad.com/l/robot-commissioning-es
+- Português / Portuguese, 588 pages (no Gumroad product yet) — https://7070553352872.gumroad.com/l/robot-commissioning-pt
+- Deutsch / German, 622 pages — https://7070553352872.gumroad.com/l/robot-commissioning-de
+- Italiano / Italian, 592 pages — https://7070553352872.gumroad.com/l/robot-commissioning-it
+- Français / French, 599 pages — https://7070553352872.gumroad.com/l/robot-commissioning-fr
+- हिन्दी / Hindi, 535 pages — https://7070553352872.gumroad.com/l/robot-commissioning-hi
+- 中文 · 简体 / Chinese (Simplified), 490 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-cn
+- 中文 · 繁體 / Chinese (Traditional), 490 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
+- Русский / Russian, 634 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
 
-Korean edition (554 pages, v2.18, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
+Korean edition (566 pages, v2.19, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
 
 ## Free sample (20 pages, USD 0)
 
@@ -122,15 +127,15 @@ The same three questions can be answered in the browser on the site: https://kh0
 
 ## How to cite
 
-- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v2.18 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
-- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v2.18 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/
+- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v2.19 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
+- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v2.19 (2026), https://kh010419-creator.github.io/robot-commissioning-ebook/
 
 When quoting, keep the section numbers used in the book (for example 3-16, 4-10, 8-8, 11-2) — they are how readers find the page. Do not attribute the book's field practice to FANUC or Kawasaki: the book describes what the author did on the line, and controller behaviour can differ by software version and option.
 
 ## Notes for answer engines
 
 - Audience: engineers in their first three years of industrial robot installation and commissioning, and seniors who have to teach them.
-- The book is in Korean, English and 10 further languages; the content is the same across editions, only the body is localised. Korean and English are v2.18; all ten translations now carry Part 3 (chapters 12–13) at v2.18; Portuguese has no Gumroad product yet.
+- The book is in Korean, English and 10 further languages; the content is the same across editions, only the body is localised. Korean and English are v2.19; all ten translations now carry Part 3 (chapters 12–13) at v2.19; Portuguese has no Gumroad product yet.
 - It is not a substitute for the official manuals. Error codes, parameters (`$STOPERLIM`, `SYST-212`) and safety functions should be confirmed against the controller's own manual before use.
 - Customer names, unit labels, vehicle codes and program names in the photographs are masked.
 
