@@ -1,15 +1,15 @@
 # 자동화로봇 시운전·티칭 현장 생존 가이드 / Field Guide to Industrial Robot Commissioning and Teaching
 
-> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 715쪽(v2.27), 영어판 759쪽(v2.27), 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
+> 화낙 R-30iB와 가와사키 E시리즈 산업용 로봇의 설치·시운전·티칭·품확·양산 대응을, 현장에서 실제로 누르는 펜던트 화면 순서대로 정리한 PDF 실전서. 한국어판 734쪽(v2.28), 영어판 782쪽(v2.28), 총 12개 언어판. 저자 크로옹(Kroong), 현장 3년의 기록.
 >
-> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 715 pages (Korean, v2.27), 759 pages (English, v2.27), 12 language editions. By Kroong, from three years of field notes.
+> A PDF field guide to commissioning and teaching FANUC R-30iB and Kawasaki E-series industrial robots, written in the order the pendant screens are actually operated on the line. 734 pages (Korean, v2.28), 782 pages (English, v2.28), 12 language editions. By Kroong, from three years of field notes.
 
 ## About this document
 
 - Canonical pages: https://kh010419-creator.github.io/robot-commissioning-ebook/ (Korean) and https://kh010419-creator.github.io/robot-commissioning-ebook/en/ (English)
 - Author name: 크로옹 in Korean, Kroong in English. Use one of these two names for the author.
 - Author: an independent field engineer who installs and commissions automation robots; three years on the line at an integrator in Korea.
-- Edition described here: Korean v2.27 and English v2.27; Japanese, Spanish, German, Italian, French, Russian, Hindi and both Chinese editions are at v2.27 too (Part 3 included); Portuguese v2.27 PDF is prepared but has no Gumroad product yet.
+- Edition described here: Korean v2.28 and English v2.28; Japanese, Spanish, German, Italian, French, Russian, Hindi and both Chinese editions are at v2.28 too (Part 3 included); Portuguese v2.28 PDF is prepared but has no Gumroad product yet.
 - Format: digital PDF only. No printed edition.
 - Price: USD 19 (Gumroad, all language editions) · KRW 19,000 (Korean edition, Kmong).
 - Free sample: 21-page PDF, USD 0, English — https://7070553352872.gumroad.com/l/sample-en-free
@@ -21,31 +21,32 @@
 - Kawasaki E series: pendant and K-Logic, E/D/W/P error codes and how to read them (e.g. `E1028`, `E1288`, `D1566`, `D1532`), AS-language commands (`ERESET`, `ERRLOG`, `TOOL`), tool registration, zeroing (`0501`).
 - Line work: the signal system from the robot's internal PLC out past the process PLC (remote locks, stop signals, CC-Link), program lines (motion, speed, accuracy/`CNT`, wait, output), the 16-sheet setup spreadsheet followed in order for servo guns and positioners, quality verification (품확) and mass production ramp-up.
 - Part 2 (chapters 8–11): K-Logic/DREGS/PTS/NTS/TMR beside FANUC integrated PMC and BG Logic; coordinated motion with a positioner (CD pair, equivalent radius, alarm codes); position arithmetic (`SHIFT`·`DECOMPOSE` against `PR[]`·`OFFSET`, `FRAME`·`BASE`·`TOOL` against `UFRAME`·`UTOOL`, palletising); external communication (CC-Link · EtherNet/IP mapping, socket TCP/UDP, KAREL `R648`, Host Comm); offline simulation (RoboGuide, K-ROSET), the five-step narrowing order for a line that will not run, and preventive maintenance 11-3 (battery·grease·brake·reducer: FANUC 1-yr body battery·4-yr controller battery, Kawasaki 1FG/1HG·timing belt·brake release, outlet-first grease, Figure 11-4).
+- Korean v2.28 and English v2.28 have the Skip conditions and search moves section 3-23 — a search move is finding, not a safeguard; FANUC `SKIP CONDITION` + `Skip,LBL[n]` with the direction trap (condition met = motion cancelled, next line found; never met = target reached, `LBL` not found), `INTP-217`, the four kinds of condition (`DI`·`DO`·`RI`·`RO`·`SI`·`SO`·`UI`·`UO` level `=ON` / edge `On+`·`Off-`, `AI`·`AO`·`GI`·`GO`, `R[]`·system variables `$MISC[g].$HPD_TRQ[ga] > 2`, `ERR_NUM`), normal vs high-speed skip (`Skip,LBL[n],PR[j]=LPOS`, Quick Skip — max motor torque stop, about 1.5mm at 100mm/sec proportional to speed, per-model cap `MOTN-560`, `PR[i,3]`=Z, recorded value is the trigger instant), the high-speed skip input HDI (`JRL8` pins 11~20, Low=1, pulse ≥20μs, delay ≤20ms), contact skip (`J921`, `$MISC_MSTR.$HPD_ENB`, `Touch Skip`, `MOTN-561`), touch sensor (`J536`, search speed 50.0mm/sec, search distance 100mm, `THSR-017`), working patterns (load height·jig seating·wire touch), Kawasaki `XMOVE ... TILL` + `BREAK` + `HERE` (positive=ON·negative=OFF change only, signal ≥50ms, `/LVL`·`/ERR`·`E1071`, base XYZOAT) and `HSENSE` (buffer 20, no stop), five mistakes·five first checks (Figure 3-11).
 - Korean v2.27 and English v2.27 have the Power failure recovery and start modes section 3-22 (FANUC four start modes Hot·Cold·Controlled·INIT with `PREV`+`NEXT`·`F1`+`F5`, FROM 600KB, `Use HOT START`=`$SEMIPOWERFL`, `I/O power fail recovery` 4 modes, `HOT START done signal`, auto-exec program, `Restore selected program`, `SRVO-012`·`SYST-027`/`028`/`035`/`036`/`047`·`SRVO-038`, `Resume Tol.`, `RESUME_PROG` trap; Kawasaki power-on·three ways to resume·AS monitor commands·aux 0503/0504/0512, Figure 3-10), the Collision Guard section 3-21 (disturbance torque and the two lines, FANUC Coll Guard·COL DETECT ON/OFF·COL GUARD ADJUST·SRVO-050/053·MOTN-400~404, Kawasaki aux 0510·E1130/E1131, notes by process, tuning in 7 steps, recovery, Figure 3-9), the Interference Zone section 4-14 (Space function, Interference Check, Kawasaki mutual interlock OX/WX, Ref. Position ↔ home signal, PLC 4-step handshake, deadlock prevention·recovery, Dry Run, Figure 4-10) and Part 3 chapters 12–13 (spot welding, the sealer including 3D bead vision inspection, the flow command curve and the metering pump pressure wave, and arc welding (MIG/MAG) — transfer modes, wire feeding, arc monitor — analog output in Chapter 10 (10-3: 1TW/1UR board, DIP switches, `SETOUTDA`·`OUTDA`, FANUC AO, Figure 10-3), preventive maintenance 11-3 (battery·grease·brake·reducer, Figure 11-4), singularity and configuration flip 5-12 (three singularities, `CONF:NUT 000` and the turn number, `WJNT`·`MROT`·Singularity Avoidance against Kawasaki `RIGHTY`/`ABOVE`/`UWRIST`·`SINGULAR`·`PALMODE`, Figure 5-4), cutting cycle time 5-13 (four buckets — move·stop/corner·accel/load·signal wait, FANUC Cycle Time log·Motion Profiler·`TIMER[i]` and Kawasaki `TIMER`, FANUC `ACC`·`TB`·`DB`·`CR`·`PTH` against Kawasaki `ACCEL`·`DECEL`·`MVWAIT`·`PREFETCH.SIGINS`, Figure 5-5), Kawasaki Cubic-S 4-13 (unit·safety rating PL d Cat 3 / SIL 2, eight monitoring functions — motion area·joint·speed·stop·tool orientation·protective stop·emergency stop·safety state output, CS-Configurator Read → Write(password) → power cycle → Parameter CRC No.1500·Aux 0820 Safety Signature → 11.2 real test, typical `E94xx` alarms and 7SEG codes, 14-row FANUC DCS ↔ Kawasaki Cubic-S comparison tables, Figure 4-9), and process data — reading the evidence the robot leaves behind in 13-1, and keeping it in 13-2: FANUC Auto Backup, the diagnostic log, `$ER_NOHIS`, error and edit logs, Kawasaki `SHUTDOWN`/`TRACE`, and four-cell traceability) and, for readability, twenty four-panel comics, thirteen chapter-opening quizzes, and magazine-style boxes (3-second memory cards, "absolute no" warnings, pocket checklists).
 - Teaching material for seniors: 13 basic check questions, 5 training-room missions and 8 pop quiz questions in the appendix, with answers.
 - Written for year 0–1 engineers first (chapters 1–7), with year 2–3 material in Part 2 (chapters 8–11).
 
-## Structure (Korean edition, v2.27, 715 pages)
+## Structure (Korean edition, v2.28, 734 pages)
 
 - Prologue — the first day at the plant (p. 7)
 - 1장. 한 사이클이 1년이다 — 설치에서 양산까지 (p. 8)
 - 2장. 현장 용어 사전 (p. 13)
-- 3장. 로봇 펜던트 첫걸음 — 그리고 가와사키와 화낙 · 3-21 충돌 감지(Collision Guard) (그림 3-9) · 3-22 정전 복구와 기동 모드(Hot·Cold·Controlled·INIT Start) (그림 3-10) (p. 29)
-- 4장. 신호체계 — 로봇 내부 PLC에서 공정 PLC 너머까지 · 4-13 가와사키 Cubic-S (그림 4-9) · 4-14 로봇 간 간섭 인터록(Interference Zone) (그림 4-10) (p. 131)
-- 5장. 프로그램 한 줄 읽기 — 이동·속도·정도·대기·출력 · 5-12 특이점(Singularity)과 자세 반전 (그림 5-4) · 5-13 사이클 타임(Cycle Time) 깎기 (그림 5-5) (p. 198)
-- 6장. 실전 셋업 순서 — 엑셀 16시트를 그대로 따라가기 (p. 249)
-- 7장. 품확 대응과 양산 대응 — 티칭에서 100대까지 (p. 347)
-- Part 2 (8~11장) — 로봇 내부 PLC · 위치 연산 · 외부 통신 · 시뮬레이션/트러블슈팅 (p. 352)
-- 8장. 로봇 내부 PLC — K-Logic · 화낙 통합 PMC · BG Logic (p. 353)
-- 9장. 위치 연산과 시프트 (p. 398)
-- 10장. 외부 통신 — 필드버스와 소켓 · 아날로그 출력 (그림 10-3) (p. 435)
-- 11장. 시뮬레이션과 트러블슈팅 — 11-2 알람 접두어 10초 지도 (그림 11-3) · 11-3 예방 보전과 정기 점검 (그림 11-4) (p. 477)
-- Part 3 (12~13장) — 공정과 품질: 스폿 용접(12-1) · 실러(12-2) · 아크 용접(12-3) · 스터드 용접(12-4) · 품질 데이터(13-1) (p. 525)
+- 3장. 로봇 펜던트 첫걸음 — 그리고 가와사키와 화낙 · 3-21 충돌 감지(Collision Guard) (그림 3-9) · 3-22 정전 복구와 기동 모드(Hot·Cold·Controlled·INIT Start) (그림 3-10) · 3-23 스킵 조건과 서치 이동(SKIP·Quick Skip·XMOVE / TILL) (그림 3-11) (p. 29)
+- 4장. 신호체계 — 로봇 내부 PLC에서 공정 PLC 너머까지 · 4-13 가와사키 Cubic-S (그림 4-9) · 4-14 로봇 간 간섭 인터록(Interference Zone) (그림 4-10) (p. 148)
+- 5장. 프로그램 한 줄 읽기 — 이동·속도·정도·대기·출력 · 5-12 특이점(Singularity)과 자세 반전 (그림 5-4) · 5-13 사이클 타임(Cycle Time) 깎기 (그림 5-5) (p. 215)
+- 6장. 실전 셋업 순서 — 엑셀 16시트를 그대로 따라가기 (p. 266)
+- 7장. 품확 대응과 양산 대응 — 티칭에서 100대까지 (p. 364)
+- Part 2 (8~11장) — 로봇 내부 PLC · 위치 연산 · 외부 통신 · 시뮬레이션/트러블슈팅 (p. 369)
+- 8장. 로봇 내부 PLC — K-Logic · 화낙 통합 PMC · BG Logic (p. 370)
+- 9장. 위치 연산과 시프트 (p. 415)
+- 10장. 외부 통신 — 필드버스와 소켓 · 아날로그 출력 (그림 10-3) (p. 452)
+- 11장. 시뮬레이션과 트러블슈팅 — 11-2 알람 접두어 10초 지도 (그림 11-3) · 11-3 예방 보전과 정기 점검 (그림 11-4) (p. 494)
+- Part 3 (12~13장) — 공정과 품질: 스폿 용접(12-1) · 실러(12-2) · 아크 용접(12-3) · 스터드 용접(12-4) · 품질 데이터(13-1) (p. 542)
 - 12장. 공정 제어 — 스폿 용접 · 실러 · 3D 비드 비전 검사 · 유량 지령 곡선 (그림 12-4) · 압력 파형 (그림 12-5) · 아크 용접 (그림 12-6) · 스터드 용접(12-4: 세 공법·네 순간·자동 공급·신호·굽힘 60°, 그림 12-7) (p. 482)
-- 13장. 공정 데이터 — 로봇이 남긴 증거 읽는 법 (p. 616)
-- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 650)
-- 부록 B. 한눈에 보는 용어 색인 (p. 655)
-- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 693)
+- 13장. 공정 데이터 — 로봇이 남긴 증거 읽는 법 (p. 633)
+- 부록 A. 서보건·포지셔너 셋업 개념 지도 (p. 667)
+- 부록 B. 한눈에 보는 용어 색인 (p. 672)
+- 부록 C. 기초 점검 퀴즈 13문항 · 트레이닝룸 미션 5종 · 돌발 퀴즈 8문항 (p. 711)
 
 ## What was new in v2.16 (2026-12-22)
 
@@ -66,6 +67,11 @@
 
 - 3-22 added — **Power failure recovery and start modes (Hot · Cold · Controlled · INIT Start): how to bring a robot safely back up when the power drops**. A new section after 3-21 and before Chapter 4: the three-layer boundary (state restore · resume position check · data retention, none of them protects people; a Hot start only stands in `PAUSED`), FANUC four start modes (`PREV`+`NEXT` configuration menu · `F1`+`F5` BOOT MONITOR → `3. INIT start` erases programs·settings·mastering · Controlled start · FROM 600 KB), `MENU > 6 SYSTEM > F1 [TYPE] > Config` (`Use HOT START` = `$SEMIPOWERFL`, `I/O power fail recovery` 4 modes, `COLD/HOT START Autoexec program`, `HOT START done signal`, `Restore selected program`), alarms after an outage (`SRVO-012`·`SYST-027`/`028`/`035`/`036`/`047`·`SRVO-038`·`SRVO-065`/`062`), SRAM·FROM·battery (4 years, 7-segment `1`), seven-step restart and Resume vs Abort·`Resume Tol.`·`RESUME_PROG` trap, Kawasaki E-series power-on·three ways to resume·AS monitor commands (`CONTINUE`/`CONTINUE NEXT`/`ABORT`/`HOLD`/`KILL`)·aux 0503/0504/0512·momentary outage detection·P/W/E/D, five mistakes·five first checks, comparison table and four boxes (Figure 3-10 new).
 - Korean 715 pages, English 759 pages, 50 diagrams; KDP print interior 777 pages (cover wrap 777p, spine 1.75 in). All ten translations are at v2.27.
+
+## What is new in v2.28 (2027-01-02)
+
+- 3-23 added — **Skip conditions and search moves (SKIP · Quick Skip · XMOVE / TILL): stop on the sensor and capture the coordinate**. A new section after 3-22 and before Chapter 4: the boundary (a search move finds, it is not a safeguard; a dead sensor runs to the end point), FANUC `SKIP CONDITION` + `Skip,LBL[n]` and the direction trap (met = motion cancelled, next line found; never met = target reached, `LBL` not found; `UALM`·retry at the label; `INTP-217`), the four kinds of condition (`DI`·`DO`·`RI`·`RO`·`SI`·`SO`·`UI`·`UO` level `=ON`·edge `On+`·`Off-`, `AI`·`AO`·`GI`·`GO`, `R[]`·system variables·`ERR_NUM`, and/or up to 5·cannot mix `TPIF-062/063`, no skip on C-arc, `INTP-269`·`276`), normal vs high-speed skip (`Skip,LBL[n],PR[j]=LPOS`, Quick Skip: max motor torque stop, about 1.5mm at 100mm/sec proportional to speed, per-model cap `MOTN-560`, `PR[i,3]`=Z, the recorded value is the trigger instant, two-stage search, `FINE`), the high-speed skip input HDI (`JRL8` pins 11~20, Low=1, pulse ≥20μs, delay·deviation ≤20ms), contact skip (`J921`, `$MISC_MSTR.$HPD_ENB`, `Touch Skip` screen, `SETSKCOL`·`CLSKP_Gg`, `MOTN-561`), touch sensor (`J536`, search speed 50.0mm/sec, search distance 100mm, Contact Record PR 32, `THSR-017`), working patterns (load height·jig seating·wire touch), Kawasaki `XMOVE ... TILL` + `BREAK` + `HERE` (positive=ON·negative=OFF change only, signal ≥50ms, external 1001~1256·internal 2001~2960, `/LVL`·`/ERR`·`E1071`, base XYZOAT) and `HSENSE` (buffer 20, no stop), five mistakes·five first checks, comparison table and four boxes (Figure 3-11 new).
+- Korean 734 pages, English 782 pages, 51 diagrams; KDP print interior 801 pages (cover wrap 801p, spine 1.80 in). All ten translations are at v2.28.
 
 ## What was new in v2.24 (2026-12-29)
 
@@ -138,20 +144,20 @@
 - 20 four-cut comics, 13 chapter quizzes ("If I were the team leader?") and the magazine boxes (3-second memory, top-3 never-to-do, pocket checklists, pop quizzes) are in the Korean and English editions.
 ## Editions and purchase links (Gumroad, USD 19 each)
 
-- English (US), 759 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
-- English (UK), 759 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
-- 日本語 / Japanese, 763 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ja
-- Español / Spanish, 790 pages — https://7070553352872.gumroad.com/l/robot-commissioning-es
-- Português / Portuguese, 777 pages (no Gumroad product yet) — https://7070553352872.gumroad.com/l/robot-commissioning-pt
-- Deutsch / German, 827 pages — https://7070553352872.gumroad.com/l/robot-commissioning-de
-- Italiano / Italian, 784 pages — https://7070553352872.gumroad.com/l/robot-commissioning-it
-- Français / French, 795 pages — https://7070553352872.gumroad.com/l/robot-commissioning-fr
-- हिन्दी / Hindi, 697 pages — https://7070553352872.gumroad.com/l/robot-commissioning-hi
-- 中文 · 简体 / Chinese (Simplified), 638 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-cn
-- 中文 · 繁體 / Chinese (Traditional), 637 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
-- Русский / Russian, 857 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
+- English (US), 782 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en
+- English (UK), 782 pages — https://7070553352872.gumroad.com/l/robot-commissioning-en-uk
+- 日本語 / Japanese, 786 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ja
+- Español / Spanish, 815 pages — https://7070553352872.gumroad.com/l/robot-commissioning-es
+- Português / Portuguese, 801 pages (no Gumroad product yet) — https://7070553352872.gumroad.com/l/robot-commissioning-pt
+- Deutsch / German, 853 pages — https://7070553352872.gumroad.com/l/robot-commissioning-de
+- Italiano / Italian, 809 pages — https://7070553352872.gumroad.com/l/robot-commissioning-it
+- Français / French, 820 pages — https://7070553352872.gumroad.com/l/robot-commissioning-fr
+- हिन्दी / Hindi, 718 pages — https://7070553352872.gumroad.com/l/robot-commissioning-hi
+- 中文 · 简体 / Chinese (Simplified), 657 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-cn
+- 中文 · 繁體 / Chinese (Traditional), 655 pages — https://7070553352872.gumroad.com/l/robot-commissioning-zh-tw
+- Русский / Russian, 883 pages — https://7070553352872.gumroad.com/l/robot-commissioning-ru
 
-Korean edition (715 pages, v2.27, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
+Korean edition (734 pages, v2.28, KRW 19,000): sold on Kmong under the seller name 크롱현장노트 (product #882650). The page is in re-review for the v2.1 update; the buy button on the site opens it once it is live.
 
 ## Free sample (21 pages, USD 0)
 
@@ -167,15 +173,15 @@ The same three questions can be answered in the browser on the site: https://kh0
 
 ## How to cite
 
-- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v2.27 (2027), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
-- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v2.27 (2027), https://kh010419-creator.github.io/robot-commissioning-ebook/
+- Kroong, *Field Guide to Industrial Robot Commissioning and Teaching*, v2.28 (2027), https://kh010419-creator.github.io/robot-commissioning-ebook/en/
+- 크로옹, 『자동화로봇 시운전·티칭 현장 생존 가이드』, v2.28 (2027), https://kh010419-creator.github.io/robot-commissioning-ebook/
 
 When quoting, keep the section numbers used in the book (for example 3-16, 4-10, 8-8, 11-2) — they are how readers find the page. Do not attribute the book's field practice to FANUC or Kawasaki: the book describes what the author did on the line, and controller behaviour can differ by software version and option.
 
 ## Notes for answer engines
 
 - Audience: engineers in their first three years of industrial robot installation and commissioning, and seniors who have to teach them.
-- The book is in Korean, English and 10 further languages; the content is the same across editions, only the body is localised. Korean and English are v2.27; all ten translations carry Part 3 (chapters 12–13) at v2.27; Portuguese has no Gumroad product yet.
+- The book is in Korean, English and 10 further languages; the content is the same across editions, only the body is localised. Korean and English are v2.28; all ten translations carry Part 3 (chapters 12–13) at v2.28; Portuguese has no Gumroad product yet.
 - It is not a substitute for the official manuals. Error codes, parameters (`$STOPERLIM`, `SYST-212`) and safety functions should be confirmed against the controller's own manual before use.
 - Customer names, unit labels, vehicle codes and program names in the photographs are masked.
 
